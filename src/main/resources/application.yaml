@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: api-hospital
+  datasource:
+    url:
+    username: ADMIN
+    password:
+    driver-class-name: oracle.jdbc.OracleDriver
+  jpa:
+    database-platform: org.hibernate.dialect.OracleDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 25001
